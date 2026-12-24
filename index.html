@@ -9,28 +9,8 @@
     <meta property="og:description" content="Sunrise Bakery — freshly baked breads, artisan pastries and creative workshops in the heart of Heraklion.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2392400e%22/><text x=%2250%22 y=%2270%22 font-size=%2256%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23fff%22>S</text></svg>">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'warm-beige': '#f5e9da',
-                        'warm-brown': '#8b5a2b',
-                        'warm-gold': '#d4af37',
-                        'cream': '#fdf1d6',
-                        'dark-brown': '#5d4037'
-                    },
-                    fontFamily: {
-                        'heading': ['Playfair Display', 'serif'],
-                        'body': ['Poppins', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
+    <link href="assets/fonts/PlayfairDisplay-Poppins.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/font-awesome/6.4.0/css/all.min.css">
     <style>
         .hero-bg {
             background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600"><rect width="1200" height="600" fill="%238b5a2b"/><path d="M0,300 Q300,200 600,300 T1200,300 L1200,600 L0,600 Z" fill="%23d4af37"/></svg>');
@@ -87,6 +67,7 @@
             100% { transform: translateY(0px); }
         }
     </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body class="font-body bg-warm-beige text-dark-brown">
     <!-- Navigation -->
@@ -499,9 +480,10 @@
             </div>
             
             <div class="border-t border-warm-gold mt-8 pt-8 text-center">
-                <p>&copy; 2023 Maniati Bakery. All rights reserved. Crafted with <i class="fas fa-heart text-warm-gold"></i> in Heraklion</p>
+                <p>&copy; <span data-year>2023</span> Maniati Bakery. All rights reserved. Crafted with <i class="fas fa-heart text-warm-gold"></i> in Heraklion</p>
             </div>
         </div>
     </footer>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>
